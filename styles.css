@@ -268,3 +268,32 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: var(--v
 .conversa-final { background: rgba(255,255,255,.85); border-radius: 18px; padding: 14px 16px; line-height: 1.5; color: var(--texto); margin: 0 0 14px; }
 .conversa-final:empty { display: none; }
 .escolha-horario .sumiu { color: #C2413B; }
+
+/* ===== Modo escuro automático (segue o aparelho) ===== */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --tinta: #F3F0FA; --texto: #C9C3DA; --suave: #A39DB8;
+    --papel: #120E1D; --branco: #1C1729;
+    --violeta: #B9A8F0; --violeta-claro: #2A2340; --verde-claro: #12301F;
+    --roxo-escuro: #D9CEFA; --linha: #352D4D;
+    --sombra: 0 18px 50px rgba(0, 0, 0, .45);
+  }
+  .bolha { opacity: .28; }
+  .b1, .b3 { background: radial-gradient(circle, #4A3A80 0%, transparent 65%); }
+  .b2 { background: radial-gradient(circle, #1E5A3E 0%, transparent 65%); }
+  .voltar, .chip span, .navegador, .folha-ilustra, .hora-form, .upload:hover, .upload.arrastando { background: #1C1729; }
+  .cartao .caixa, .revisao div, .proximos div, .conversa-final, .escolha-horario, .exemplo, .upload, .dia-form, .estilo .marcador { background: rgba(34, 28, 52, .9); }
+  input, textarea, select { background: #1C1729 !important; border-color: var(--linha) !important; color: var(--tinta) !important; }
+  input::placeholder, textarea::placeholder { color: #8A84A0; }
+  .ajuda:hover { background: #352D4D; }
+  .topo { background: rgba(18, 14, 29, .85); }
+  .navegador span { background: #2A2340; }
+  .navegador i { background: #4A4166; }
+  .upload { border-color: #4A3A80; }
+  .logo-item img { border-color: #352D4D; }
+  .cor { border-color: #2A2340; }
+  .logo-tirar { background: #5E4A92; color: #fff; }
+  .selo { color: #D9CEFA; }
+}

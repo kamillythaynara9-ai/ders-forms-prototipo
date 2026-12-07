@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DERS · Vamos criar o seu site</title>
 <meta name="description" content="Responda em poucos minutos e receba o protótipo do site da sua empresa, com a sua cara, e um vídeo mostrando como ele funciona.">
-<meta name="theme-color" content="#5E4A92">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#5E4A92" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120E1D" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="DERS · Vamos criar o seu site">
 <meta property="og:description" content="Responda em poucos minutos e receba o protótipo do site da sua empresa, sem compromisso.">
@@ -28,7 +30,7 @@
 
 <!-- Abertura -->
 <section class="tela abertura ativa" id="abertura">
-  <div class="intro-logo" role="img" aria-label="DERS"><span class="simb"><img class="peca-s" src="marca-s.png" alt=""><img class="peca-d" src="marca-d.png" alt=""></span><img class="palavra" src="marca-ders.png" alt=""></div>
+  <div class="intro-logo" role="img" aria-label="DERS"><span class="simb"><img class="peca-s" src="marca-s.png" alt=""><img class="peca-d" src="marca-d.png" alt=""></span><picture><source srcset="marca-ders-branca.png" media="(prefers-color-scheme: dark)"><img class="palavra" src="marca-ders.png" alt=""></picture></div>
   <div class="abertura-conteudo">
     <p class="selo">Protótipo grátis e sem compromisso</p>
     <h1>Vamos criar o <em>site da sua empresa</em></h1>
@@ -51,7 +53,7 @@
       <div class="progresso-texto"><span id="passo-nome">Você</span><span id="passo-num">1 de 8</span></div>
       <div class="barra"><span id="barra"></span></div>
     </div>
-    <span class="marca"><img src="marca-logo.png" alt="DERS"></span>
+    <span class="marca"><picture><source srcset="logo-branca.png" media="(prefers-color-scheme: dark)"><img src="marca-logo.png" alt="DERS"></picture></span>
   </header>
   <form id="form" novalidate autocomplete="on">
     <input type="text" name="armadilha" class="armadilha" tabindex="-1" autocomplete="off" aria-hidden="true">
