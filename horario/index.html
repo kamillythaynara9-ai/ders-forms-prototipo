@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DERS · Confirmar horário</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#5E4A92">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#5E4A92" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120E1D" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="DERS · Confirme o horário da nossa conversa">
 <meta property="og:image" content="https://ders-forms-prototipo.vercel.app/og.png">
 <link rel="icon" href="/favicon.png" type="image/png">
@@ -25,12 +27,13 @@
   .botoes { display: grid; gap: 12px; }
   .btn.secundario.largo { width: 100%; }
   .resposta { animation: sobe .6s cubic-bezier(.2,.8,.2,1) both; }
+  @media (prefers-color-scheme: dark) { .cartao-hora { background: rgba(34, 28, 52, .9); box-shadow: 0 18px 50px rgba(0,0,0,.4); } .cal { background: #1C1729; box-shadow: 0 6px 18px rgba(0,0,0,.35); } }
 </style>
 </head>
 <body>
 <div class="fundo" aria-hidden="true"><span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span></div>
 <main class="proposta">
-  <div class="intro-logo" role="img" aria-label="DERS"><span class="simb"><img class="peca-s" src="/marca-s.png" alt=""><img class="peca-d" src="/marca-d.png" alt=""></span><img class="palavra" src="/marca-ders.png" alt=""></div>
+  <div class="intro-logo" role="img" aria-label="DERS"><span class="simb"><img class="peca-s" src="/marca-s.png" alt=""><img class="peca-d" src="/marca-d.png" alt=""></span><picture><source srcset="/marca-ders-branca.png" media="(prefers-color-scheme: dark)"><img class="palavra" src="/marca-ders.png" alt=""></picture></div>
   <div id="conteudo" aria-live="polite"><p class="lead">Carregando...</p></div>
 </main>
 <script src="/config.js"></script>
