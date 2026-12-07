@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DERS · Vamos criar o seu site</title>
+<meta name="description" content="Responda em poucos minutos e receba o protótipo do site da sua empresa, com a sua cara, e um vídeo mostrando como ele funciona.">
+<meta name="theme-color" content="#5E4A92">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DERS · Vamos criar o seu site">
+<meta property="og:description" content="Responda em poucos minutos e receba o protótipo do site da sua empresa, sem compromisso.">
+<meta property="og:url" content="https://formsders.vercel.app/">
+<meta property="og:image" content="https://formsders.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Syne:wght@600..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="fundo" aria-hidden="true">
+  <span class="bolha b1"></span><span class="bolha b2"></span><span class="bolha b3"></span>
+</div>
+
+<!-- Abertura -->
+<section class="tela abertura ativa" id="abertura">
+  <div class="intro-logo" role="img" aria-label="DERS"><span class="simb"><img class="peca-s" src="marca-s.png" alt=""><img class="peca-d" src="marca-d.png" alt=""></span><img class="palavra" src="marca-ders.png" alt=""></div>
+  <div class="abertura-conteudo">
+    <p class="selo">Protótipo grátis e sem compromisso</p>
+    <h1>Vamos criar o <em>site da sua empresa</em></h1>
+    <p class="lead">Responda algumas perguntas rápidas. Com elas, a gente cria um site de exemplo com a cara do seu negócio e um vídeo mostrando como ele funciona.</p>
+    <ul class="beneficios">
+      <li><span class="num">1</span>Você responde, leva uns 5 minutos</li>
+      <li><span class="num">2</span>A gente cria o protótipo e o vídeo</li>
+      <li><span class="num">3</span>Você escolhe o melhor horário para conversarmos</li>
+    </ul>
+    <button class="btn principal" id="comecar" type="button">Começar <span aria-hidden="true">→</span></button>
+    <p class="miudo">Ao continuar, você concorda em usarmos estas respostas só para criar o seu protótipo e falar com você.</p>
+  </div>
+</section>
+
+<!-- Formulário -->
+<section class="tela formulario" id="formulario" aria-live="polite">
+  <header class="topo">
+    <button class="voltar" id="voltar" type="button" aria-label="Voltar">←</button>
+    <div class="progresso">
+      <div class="progresso-texto"><span id="passo-nome">Você</span><span id="passo-num">1 de 8</span></div>
+      <div class="barra"><span id="barra"></span></div>
+    </div>
+    <span class="marca"><img src="marca-logo.png" alt="DERS"></span>
+  </header>
+  <form id="form" novalidate autocomplete="on">
+    <input type="text" name="armadilha" class="armadilha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div id="passos"></div>
+  </form>
+  <footer class="rodape-form">
+    <button class="btn principal" id="avancar" type="button">Continuar <span aria-hidden="true">→</span></button>
+  </footer>
+</section>
+
+<!-- Enviado -->
+<section class="tela final" id="final">
+  <div class="check" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><path d="M36 62 L53 78 L86 44"/></svg>
+  </div>
+  <h2 id="final-titulo">Recebido!</h2>
+  <p class="lead" id="final-texto">Agora é com a gente.</p>
+  <p class="conversa-final" id="final-conversa"></p>
+  <div class="proximos">
+    <div><span class="num">1</span><p><b>Analisamos o seu pedido</b> e confirmamos o horário da conversa.</p></div>
+    <div><span class="num">2</span><p><b>Criamos o protótipo e um vídeo</b> do seu site, com a sua logo e as suas cores.</p></div>
+    <div><span class="num">3</span><p><b>Te ligamos no horário combinado</b> para mostrar tudo e ouvir o que você quer mudar.</p></div>
+  </div>
+  <p class="miudo">Qualquer dúvida, é só responder a nossa mensagem no WhatsApp.</p>
+</section>
+
+<!-- Folha de ajuda -->
+<div class="folha" id="folha" role="dialog" aria-modal="true" aria-labelledby="folha-titulo" hidden>
+  <div class="folha-fundo" data-fechar></div>
+  <div class="folha-caixa">
+    <button class="folha-fechar" type="button" data-fechar aria-label="Fechar">×</button>
+    <h3 id="folha-titulo"></h3>
+    <div id="folha-corpo"></div>
+    <button class="btn secundario" type="button" data-fechar>Entendi</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
